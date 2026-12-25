@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MAMY_SHOP - Mode et élégance pour toutes les occasions." />
+    <title>MAMY_SHOP | Votre style, votre signature</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23171714%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2258%22 fill=%22%23c89a5b%22>M</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="accueil">
+      <div class="nav-wrap">
+        <a class="brand" href="#accueil" aria-label="MAMY_SHOP accueil">
+          <span>MAMY</span><b>SHOP</b>
+        </a>
+        <nav class="nav" id="main-nav" aria-label="Navigation principale">
+          <a href="#nouveautes">Nouveautés</a>
+          <a href="#boutique">Boutique</a>
+          <a href="#promotions">Promotions</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-button menu-button" id="menu-button" type="button" aria-label="Ouvrir le menu" aria-controls="main-nav" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <button class="icon-button cart-button" id="cart-button" type="button" aria-label="Ouvrir le panier">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="nouveautes">
+        <div class="hero-copy">
+          <p class="eyebrow">Nouvelle collection</p>
+          <h1>Votre style,<br /><em>votre signature.</em></h1>
+          <p class="hero-text">Des pièces élégantes et accessibles pour vous accompagner au quotidien.</p>
+          <a class="primary-button" href="#boutique">Découvrir la collection <span>→</span></a>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.svg" alt="Collection de vêtements MAMY_SHOP" />
+          <div class="hero-badge"><strong>-20%</strong><span>sur la nouvelle<br />collection</span></div>
+        </div>
+      </section>
+
+      <section class="categories" aria-label="Catégories">
+        <button class="category active" type="button" data-category="Tout">Tout</button>
+        <button class="category" type="button" data-category="Femmes">Femmes</button>
+        <button class="category" type="button" data-category="Hommes">Hommes</button>
+        <button class="category" type="button" data-category="Accessoires">Accessoires</button>
+      </section>
+
+      <section class="shop" id="boutique">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Sélection du moment</p>
+            <h2>Nos coups de cœur</h2>
+          </div>
+          <p id="product-count">8 articles</p>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="promo" id="promotions">
+        <div>
+          <p class="eyebrow">Offre spéciale</p>
+          <h2>Les tendances à prix doux</h2>
+          <p>Profitez de remises exclusives sur une sélection de pièces.</p>
+        </div>
+        <a class="secondary-button" href="#boutique">Voir les offres</a>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="cart-panel" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Votre panier</h2>
+        <button class="icon-button" id="cart-close" type="button" aria-label="Fermer le panier">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Total</span><strong id="cart-total">0 GNF</strong></div>
+        <button class="whatsapp-button" id="checkout-button" type="button">Commander sur WhatsApp</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <footer>
+      <a class="brand footer-brand" href="#accueil"><span>MAMY</span><b>SHOP</b></a>
+      <p>© 2026 MAMY_SHOP. Tous droits réservés.</p>
+      <a class="whatsapp-link" href="https://wa.me/224627778026" target="_blank" rel="noreferrer">WhatsApp</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
